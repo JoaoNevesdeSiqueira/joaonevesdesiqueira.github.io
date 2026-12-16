@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>João Neves — Desenvolvimento e dados</title>
+<meta name="description" content="Portfólio de João Pedro Neves de Siqueira, bacharel em Ciência da Computação em Curitiba. Aplicações web, análise de dados e inteligência artificial.">
+<meta name="theme-color" content="#080c15">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="inicio">
+<header><nav aria-label="Principal">
+<a href="#inicio" aria-label="Início"><img src="mark.svg" width="54" height="43" alt="JN"></a>
+<a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+<a href="https://github.com/JoaoNevesdeSiqueira">GitHub ↗</a>
+</nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<small><i></i> Curitiba, Brasil</small>
+<h1>João <span>Neves</span></h1>
+<p>Sou bacharel em Ciência da Computação pela Universidade Tuiuti do Paraná. Desenvolvo aplicações web, automatizo análises de dados e estudo segurança de software.</p>
+<div class="actions"><a class="primary" href="#projetos">Ver projetos ↓</a><a href="mailto:jpedro.nsk@gmail.com">Enviar e-mail ↗</a></div>
+</div>
+<figure><canvas width="600" height="520" aria-hidden="true"></canvas>
+<figcaption hidden><button id="shape" title="Trocar forma">01 / 03 · Nó de trevo ⟳</button><button id="motion" aria-label="Pausar animação">Ⅱ</button></figcaption>
+</figure>
+</section>
+<section id="projetos"><div class="heading"><h2>Projetos</h2>
+<div class="filters" role="group" aria-label="Filtrar projetos" hidden>
+<button data-filter="all" aria-pressed="true">Todos</button><button data-filter="web">Web</button><button data-filter="dados">Dados</button><button data-filter="ia">IA</button>
+</div></div>
+<div class="cards">
+<article data-type="web">
+<img src="art/agendai.svg" width="440" height="300" alt="" loading="lazy">
+<div><small>Java · Spring Boot · React</small><h3>Agendaí</h3>
+<p>Escolha um serviço, um profissional e um horário. No painel da equipe, acompanhe as reservas e o faturamento.</p><footer><a href="https://joaonevesdesiqueira.github.io/agendai/">Testar agenda ↗</a><a href="https://github.com/JoaoNevesdeSiqueira/agendai">Código ↗</a></footer></div>
+</article>
+<article data-type="dados">
+<img src="art/painel-acidentes-rodovias.svg" width="440" height="300" alt="" loading="lazy">
+<div><small>Python · DuckDB · Streamlit</small><h3>Rodovias federais</h3>
+<p>Explore 213.497 registros da PRF e compare os horários e as causas dos acidentes por estado.</p><footer><a href="https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/">Abrir painel ↗</a><a href="https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias">Código ↗</a></footer></div>
+</article>
+<article data-type="dados">
+<img src="art/marketplace-sql.svg" width="440" height="300" alt="" loading="lazy">
+<div><small>PostgreSQL · SQL · Python</small><h3>Marketplace SQL</h3>
+<p>Como vender a última unidade sem duplicar o pedido? Um laboratório de transações com 100 mil pedidos fictícios.</p><footer><a href="https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html">Ver relatório ↗</a><a href="https://github.com/JoaoNevesdeSiqueira/marketplace-sql">Código ↗</a></footer></div>
+</article>
+<article data-type="web ia">
+<img src="art/phishing-url-detector.svg" width="440" height="300" alt="" loading="lazy">
+<div><small>FastAPI · scikit-learn</small><h3>Triagem de links</h3>
+<p>Uma API local estima o risco de phishing a partir do texto de uma URL, sem abrir a página. O resultado orienta a revisão humana.</p><footer><a href="https://github.com/JoaoNevesdeSiqueira/phishing-url-detector">Código ↗</a></footer></div>
+</article>
+<article data-type="ia">
+<img src="art/Inteligencia-artificial.svg" width="440" height="300" alt="" loading="lazy">
+<div><small>Python · Algoritmos genéticos</small><h3>Busca e otimização</h3>
+<p>Quatro estratégias para sair de um labirinto e um experimento com 360 tentativas para resolver o problema da mochila.</p><footer><a href="https://github.com/JoaoNevesdeSiqueira/Inteligencia-artificial">Código ↗</a></footer></div>
+</article>
+<article data-type="dados">
+<img src="art/bot-indicadores.svg" width="440" height="300" alt="" loading="lazy">
+<div><small>Python · SQLite · Excel</small><h3>Indicadores econômicos</h3>
+<p>Dos dados do Banco Central a um boletim de dólar, Selic e IPCA, com histórico local e envio opcional pelo Telegram.</p><footer><a href="https://github.com/JoaoNevesdeSiqueira/bot-indicadores">Código ↗</a></footer></div>
+</article>
+</div></section>
+<section id="contato"><small>Contato</small>
+<h2>Vamos conversar?</h2>
+<a href="mailto:jpedro.nsk@gmail.com">jpedro.nsk@gmail.com ↗</a>
+<button id="copy" hidden>Copiar e-mail</button></section>
+</main>
+<footer class="end"><span>João Pedro Neves de Siqueira</span><a href="#inicio">Topo ↑</a></footer>
+</body></html>
