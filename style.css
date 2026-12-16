@@ -27,6 +27,7 @@ figure{position:relative;margin:0;min-width:0;background:radial-gradient(ellipse
 canvas{display:block;width:100%;height:auto;aspect-ratio:600/520}
 figcaption{justify-content:center;gap:16px;color:#b2c2df;font-size:12px}
 figcaption button{min-height:38px}
+#shape{width:38px;border:1px solid #3a4660;border-radius:50%;font-size:21px;line-height:1}
 #motion{width:38px;border:1px solid #3a4660;border-radius:50%}
 #projetos,#contato{border-top:1px solid var(--line);padding:56px 0 86px}
 .heading,.end{justify-content:space-between;gap:20px;flex-wrap:wrap}

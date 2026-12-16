@@ -32,7 +32,7 @@ function curve(t,p,q) {
 function build(){
   points=[]
   const [p,q,name] = forms[shape]
-  select('#shape').textContent = '0'+(shape+1)+' / 03 · '+name+' ⟳'
+  select('#shape').setAttribute('aria-label','Forma '+name+'. Trocar forma')
   for(let j=0;j<328;j++){
     const t = 2*PI*j/328
     const [x,y,z] = curve(t,p,q)
