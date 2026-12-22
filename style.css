@@ -53,3 +53,5 @@ article footer a:hover,#contato a:hover{text-decoration:underline}
 @media(max-width:780px){.hero{grid-template-columns:1fr;padding:45px 0 28px}h1{font-size:min(15vw,90px)}figure{width:min(100%,440px);margin:14px auto 0}.intro p{max-width:100%}.heading{align-items:flex-start;flex-direction:column}nav{height:70px;font-size:14px;gap:15px}nav img{width:38px}nav a:last-child{padding:6px 10px}.filters button{padding:9px 14px}#projetos,#contato{padding:40px 0}.cards{margin-top:22px}.end{font-size:12px}#copy{margin-left:0}.actions{flex-wrap:wrap}.primary{padding:12px 16px}}
 @media(max-width:640px){.cards{grid-template-columns:1fr}.actions{font-size:14px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none}}
+
+.preview{margin-top:18px;color:var(--muted);font-size:14px}.preview summary{cursor:pointer;color:var(--cyan);font-weight:600}.preview img{margin:12px 0 8px;border-radius:9px;border:1px solid var(--line)}.preview p{font-size:13px}
